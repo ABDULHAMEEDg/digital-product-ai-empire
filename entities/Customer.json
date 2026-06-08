@@ -1,0 +1,64 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "x",
+        "facebook",
+        "email",
+        "organic",
+        "referral",
+        "other"
+      ]
+    },
+    "products_purchased": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "total_spent": {
+      "type": "number"
+    },
+    "lifetime_value": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "lead",
+        "prospect",
+        "customer",
+        "vip",
+        "churned"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    },
+    "funnel_id": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Customer"
+}

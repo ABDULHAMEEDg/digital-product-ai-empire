@@ -1,0 +1,52 @@
+{
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string"
+    },
+    "total_revenue": {
+      "type": "number"
+    },
+    "total_sales": {
+      "type": "number"
+    },
+    "total_leads": {
+      "type": "number"
+    },
+    "conversion_rate": {
+      "type": "number"
+    },
+    "average_order_value": {
+      "type": "number"
+    },
+    "mrr": {
+      "type": "number"
+    },
+    "cac": {
+      "type": "number"
+    },
+    "content_pieces_generated": {
+      "type": "number"
+    },
+    "ebooks_completed": {
+      "type": "number"
+    },
+    "top_performing_product": {
+      "type": "string"
+    },
+    "top_performing_platform": {
+      "type": "string"
+    },
+    "platform_breakdown": {
+      "type": "object"
+    },
+    "funnel_performance": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "required": [],
+  "name": "Analytics"
+}

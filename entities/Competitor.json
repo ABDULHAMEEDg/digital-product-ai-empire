@@ -1,0 +1,58 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "niche": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string"
+    },
+    "profile_url": {
+      "type": "string"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_revenue": {
+      "type": "number"
+    },
+    "follower_count": {
+      "type": "number"
+    },
+    "engagement_rate": {
+      "type": "number"
+    },
+    "pricing": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "weaknesses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_strategy": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Competitor"
+}

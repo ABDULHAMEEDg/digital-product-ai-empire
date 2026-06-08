@@ -1,0 +1,84 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "niche": {
+      "type": "string"
+    },
+    "target_audience": {
+      "type": "string"
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "chapter_number": {
+            "type": "number"
+          },
+          "title": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          },
+          "word_count": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "table_of_contents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "introduction": {
+      "type": "string"
+    },
+    "conclusion": {
+      "type": "string"
+    },
+    "cover_design_brief": {
+      "type": "string"
+    },
+    "cover_image_url": {
+      "type": "string"
+    },
+    "sales_description": {
+      "type": "string"
+    },
+    "total_word_count": {
+      "type": "number"
+    },
+    "pdf_url": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "outline",
+        "in_progress",
+        "completed",
+        "published"
+      ]
+    },
+    "writing_style": {
+      "type": "string"
+    },
+    "page_count": {
+      "type": "number"
+    }
+  },
+  "required": [],
+  "name": "Ebook"
+}

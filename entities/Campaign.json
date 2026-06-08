@@ -1,0 +1,67 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "x",
+        "facebook",
+        "email",
+        "multi_platform"
+      ]
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "funnel_id": {
+      "type": "string"
+    },
+    "content_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "paused",
+        "completed"
+      ]
+    },
+    "start_date": {
+      "type": "string"
+    },
+    "end_date": {
+      "type": "string"
+    },
+    "budget": {
+      "type": "number"
+    },
+    "leads_generated": {
+      "type": "number"
+    },
+    "sales_generated": {
+      "type": "number"
+    },
+    "revenue": {
+      "type": "number"
+    },
+    "cac": {
+      "type": "number"
+    },
+    "roi": {
+      "type": "number"
+    }
+  },
+  "required": [],
+  "name": "Campaign"
+}

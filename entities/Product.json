@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "ebook",
+        "guide",
+        "course",
+        "prompt_pack",
+        "notion_template",
+        "canva_template",
+        "digital_toolkit"
+      ]
+    },
+    "niche": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number"
+    },
+    "sales_count": {
+      "type": "number"
+    },
+    "revenue": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "archived"
+      ]
+    },
+    "cover_url": {
+      "type": "string"
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "sales_page_url": {
+      "type": "string"
+    },
+    "market_research_id": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [],
+  "name": "Product"
+}

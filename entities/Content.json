@@ -1,0 +1,101 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": [
+        "instagram",
+        "tiktok",
+        "snapchat",
+        "x",
+        "facebook",
+        "email",
+        "all"
+      ]
+    },
+    "content_type": {
+      "type": "string",
+      "enum": [
+        "reel",
+        "carousel",
+        "story",
+        "caption",
+        "thread",
+        "post",
+        "email",
+        "script",
+        "hook",
+        "cta",
+        "hashtags",
+        "dm_script"
+      ]
+    },
+    "content": {
+      "type": "string"
+    },
+    "hashtags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "hooks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cta": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "ebook_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "scheduled",
+        "published",
+        "archived"
+      ]
+    },
+    "scheduled_date": {
+      "type": "string"
+    },
+    "performance": {
+      "type": "object",
+      "properties": {
+        "views": {
+          "type": "number"
+        },
+        "likes": {
+          "type": "number"
+        },
+        "shares": {
+          "type": "number"
+        },
+        "clicks": {
+          "type": "number"
+        },
+        "conversions": {
+          "type": "number"
+        }
+      }
+    },
+    "repurposed_from": {
+      "type": "string"
+    },
+    "ai_generated": {
+      "type": "boolean"
+    }
+  },
+  "required": [],
+  "name": "Content"
+}
