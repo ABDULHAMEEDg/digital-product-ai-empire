@@ -1,0 +1,17 @@
+{
+  "name": "Digital Product AI Empire",
+  "description": "AI-powered platform to research markets, create digital products, generate marketing content, and sell through Instagram, TikTok, Snapchat, X, Facebook, and email marketing.",
+  "theme": "dark",
+  "primaryColor": "#8B5CF6",
+  "pages": [
+    { "path": "/", "component": "LandingPage", "public": true },
+    { "path": "/dashboard", "component": "Dashboard" },
+    { "path": "/market-research", "component": "MarketResearch" },
+    { "path": "/product-builder", "component": "ProductBuilder" },
+    { "path": "/ebook-generator", "component": "EbookGenerator" },
+    { "path": "/content-studio", "component": "ContentStudio" },
+    { "path": "/funnel-builder", "component": "FunnelBuilder" },
+    { "path": "/analytics", "component": "AnalyticsDashboard" },
+    { "path": "/settings", "component": "Settings" }
+  ]
+}
